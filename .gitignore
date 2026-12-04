@@ -1,0 +1,12 @@
+
+# FVM Version Cache
+.fvm/
+api/
+.vscode/
+.fvmrc*
+.dart_tool/
+build/
+pubspec.lock*
+.idea/
+.metadata*
+PENDING_REMOVAL.md*
